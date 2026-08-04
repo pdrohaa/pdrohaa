@@ -23,9 +23,9 @@ processamento de dados e serviços de backend.
 API REST para processamento de pagamentos, construída com Node.js,
 PostgreSQL, transações, testes automatizados, Docker e CI/CD.
 
-➡️ Adicione aqui o link do repositório público.
+➡️ https://github.com/pdrohaa/livestock-payment-api
 
 ## Contato
 
-- LinkedIn: adicione seu link
-- E-mail: adicione seu e-mail profissional
+- LinkedIn: https://www.linkedin.com/in/pedro-henrique-alves-araujo-7984b9232/
+- E-mail: pedrohenriqueaaraujo@hotmail.com
