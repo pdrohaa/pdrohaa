@@ -29,5 +29,5 @@ Backend de chatbot com estado conversacional, classificação de intenção, qua
 
 ## 📫 Contato
 
-- LinkedIn: adicione aqui a URL do seu LinkedIn
+- LinkedIn: https://www.linkedin.com/in/pedro-henrique-alves-araujo-7984b9232/
 - E-mail: pedrohenriqueaaraujo@hotmail.com
